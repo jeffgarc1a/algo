@@ -166,7 +166,7 @@ dev = [
     "prek==0.6.2",        # Same hook runner locally and in CI
     "setuptools==84.2.1", # Audit the installed build tool
     "ty==1.5.0",         # Keep type checks stable across CI runs
-    "hypothesis==6.177.3",
+    "hypothesis==6.179.0",
 ]
 
 [tool.pytest.ini_options]
